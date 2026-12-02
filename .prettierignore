@@ -1,5 +1,5 @@
 dist-web
 coverage
 CHANGELOG.md
-package-lock.json
+pnpm-lock.yaml
 src/**/__snapshots__

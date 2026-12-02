@@ -16,7 +16,7 @@ export default defineConfig({
   base: './',
   plugins: [react()],
   build: {
-    // The release workflow uploads this directory to Pages.
+    // The Pages workflow uploads this directory to GitHub Pages.
     outDir: 'dist-web',
     emptyOutDir: true,
     sourcemap: true,

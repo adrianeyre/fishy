@@ -7,7 +7,6 @@ const DrawFish: FC<IDrawFishProps> = (props: IDrawFishProps) => {
     width: 0,
     height: 0,
     opacity: 1,
-    WebkitTransform: `translate3d(${x}px, ${y}px, 0)`,
     transform: `translate3d(${x}px, ${y}px, 0)`,
     zIndex: 5000,
   });
