@@ -1,8 +1,8 @@
 {
   "name": "fishy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
-  "description": "Fishy \u2014 a browser game where a little fish eats smaller fish and avoids larger ones, written in TypeScript and React",
+  "description": "Fishy — a browser game where a little fish eats smaller fish and avoids larger ones, written in TypeScript and React",
   "keywords": [
     "fishy",
     "game",
